@@ -1,6 +1,6 @@
 {
-  "build": 10,
-  "name": "Car Dash 1.7.1",
-  "notes": "Split screen: open Waze/Maps/Spotify next to Car Dash. Every drive is saved (km, time, liters, cost in lei) with a summary when you turn the car off. Trips screen + CSV copy in Download/CarDash. Diesel price default 10 lei/L.",
+  "build": 11,
+  "name": "Car Dash 1.8",
+  "notes": "Modes: Normal, Taxi (yellow, taxi meter with lei per km) and Sport (red, engine sound that follows the RPM, camera behind the car). Switch at the bottom right of the car panel.",
   "apk": "CarDash.apk"
 }
